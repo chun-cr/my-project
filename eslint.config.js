@@ -21,4 +21,10 @@ export default defineConfig([
 
   js.configs.recommended,
   ...pluginVue.configs['flat/essential'],
+
+  {
+    rules: {
+      'vue/multi-word-component-names': 0, // 关闭 Vue 多单词组件名规则
+    },
+  },
 ])
